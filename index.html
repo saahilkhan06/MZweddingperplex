@@ -1901,6 +1901,37 @@
         }
       }
     </style>
+    <style>
+      h1.name-script,
+      p.name-script,
+      .family-card .who,
+      .names {
+        font-family: "Cormorant Garamond", Georgia, serif;
+        font-style: italic;
+        font-weight: 500;
+        white-space: nowrap;
+        text-wrap: nowrap;
+      }
+      h1.name-script,
+      p.name-script {
+        font-size: clamp(24px, 8.5vw, 58px);
+      }
+      .family-card {
+        container-type: inline-size;
+      }
+      .family-card .who {
+        font-size: clamp(18px, 9.5cqw, 40px);
+      }
+      footer .names,
+      .names {
+        font-size: clamp(20px, 7.4vw, 48px);
+        letter-spacing: 0;
+      }
+      .prof {
+        font-style: normal;
+        white-space: normal;
+      }
+    </style>
   </head>
   <body class="locked">
     <svg
